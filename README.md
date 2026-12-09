@@ -442,7 +442,7 @@ Install the following before running NeuroFlow:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/lsiddhu/Neuroflow-ai
 ```
 
 Navigate into the project:
