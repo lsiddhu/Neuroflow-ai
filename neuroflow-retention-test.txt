@@ -1,0 +1,2 @@
+NeuroFlow is an AI workflow automation platform.
+It uses Llama 3.1 8B through Ollama to generate answers.

@@ -1,0 +1,19 @@
+# NeuroFlow Test Document
+
+## Introduction
+NeuroFlow is an AI-powered workflow automation platform designed to help users build intelligent workflows and manage AI agents.
+
+## Document Intelligence
+NeuroFlow allows users to upload documents, extract their text, divide the content into smaller chunks, and generate vector embeddings using the Nomic Embed Text model.
+
+## Semantic Search
+The platform uses vector embeddings and cosine similarity to find relevant information from uploaded documents. Users can ask questions using natural language.
+
+## AI Question Answering
+NeuroFlow uses the Llama 3.1 8B model through Ollama to generate answers. The RAG pipeline retrieves relevant document chunks and provides them as context to the language model.
+
+## Technology Stack
+The backend uses Node.js, Express.js, MongoDB, and Mongoose. Ollama runs locally and provides embedding and text-generation capabilities.
+
+## Future Development
+NeuroFlow aims to support multi-step AI agents, workflow execution, task automation, and intelligent document analysis.

@@ -1,0 +1,2 @@
+NeuroFlow is an intelligent document workspace.
+It uses AI agents to understand documents and generate useful insights.
