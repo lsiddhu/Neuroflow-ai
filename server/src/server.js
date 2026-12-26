@@ -19,7 +19,7 @@ const orchestratorRoutes=require("./routes/orchestratorRoutes")
 
 app.use(
   cors({
-    origin: "http://localhost:5174",
+    origin:  import.meta.env.VITE_CLIENT_URL || "http://localhost:5174",
     credentials: true,
   })
 );

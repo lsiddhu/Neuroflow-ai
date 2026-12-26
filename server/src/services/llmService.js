@@ -1,3 +1,4 @@
+const OLLAMA_BASE_URL = process.env.OLLAMA_BASE_URL || "http://localhost:11434";
 
 const generateResponse = async (prompt) => {
   if (!prompt || typeof prompt !== "string") {
@@ -5,7 +6,7 @@ const generateResponse = async (prompt) => {
   }
 
   try {
-    const response = await fetch("http://localhost:11434/api/chat", {
+    const response = await fetch(`${OLLAMA_BASE_URL}/api/chat`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

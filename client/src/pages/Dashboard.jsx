@@ -497,9 +497,6 @@ const Dashboard = () => {
                   </p>
                 </div>
               </div>
-              <button className="rounded-lg p-2 text-slate-400 hover:bg-slate-100">
-                <Icon name="plus" size={17} />
-              </button>
             </div>
 
             <div className="flex min-h-0 flex-1 flex-col overflow-hidden px-5 py-6">
